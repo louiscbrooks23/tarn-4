@@ -24,6 +24,14 @@ There were no issues in the bring up of the board and have used it for around 10
 
 - Revision v0.1. The EasyEDA Pro project, schematic and PCB PDFs, Gerbers, BOM, pick-and-place list and board images are all here: see [`hardware/README.md`](hardware/README.md#files-in-this-folder).
 - Known issues are listed in [`hardware/README.md`](hardware/README.md#known-issues-in-this-revision).
+## Sound demo
+This is some quick sample audio recorded from the USB-C into audacity.
+
+https://github.com/user-attachments/assets/cc74341a-2862-4e08-a03c-8e87be72e324
+
+https://github.com/user-attachments/assets/f12fe574-0343-4c93-a5e6-f360749cb13b
+
+https://github.com/user-attachments/assets/315c8ee5-0ccb-45b6-bdd5-bf74bde81fae
 
 ## Licence and credits
 
